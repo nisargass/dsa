@@ -55,4 +55,20 @@ My Data Structures and Algorithms practice in Python, including problem solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0337-house-robber-iii](https://github.com/nisargass/dsa/tree/main/0337-house-robber-iii/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0460-lfu-cache](https://github.com/nisargass/dsa/tree/main/0460-lfu-cache/) | Hard |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0460-lfu-cache](https://github.com/nisargass/dsa/tree/main/0460-lfu-cache/) | Hard |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0460-lfu-cache](https://github.com/nisargass/dsa/tree/main/0460-lfu-cache/) | Hard |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0460-lfu-cache](https://github.com/nisargass/dsa/tree/main/0460-lfu-cache/) | Hard |
 <!---LeetCode Topics End-->
