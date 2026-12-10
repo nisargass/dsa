@@ -35,4 +35,24 @@ My Data Structures and Algorithms practice in Python, including problem solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0761-special-binary-string](https://github.com/nisargass/dsa/tree/main/0761-special-binary-string/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0337-house-robber-iii](https://github.com/nisargass/dsa/tree/main/0337-house-robber-iii/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0337-house-robber-iii](https://github.com/nisargass/dsa/tree/main/0337-house-robber-iii/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0337-house-robber-iii](https://github.com/nisargass/dsa/tree/main/0337-house-robber-iii/) | Medium |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0337-house-robber-iii](https://github.com/nisargass/dsa/tree/main/0337-house-robber-iii/) | Medium |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0337-house-robber-iii](https://github.com/nisargass/dsa/tree/main/0337-house-robber-iii/) | Medium |
 <!---LeetCode Topics End-->
