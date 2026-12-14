@@ -17,6 +17,7 @@ My Data Structures and Algorithms practice in Python, including problem solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/nisargass/dsa/tree/main/0075-sort-colors/) | Medium |
+| [0485-max-consecutive-ones](https://github.com/nisargass/dsa/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/nisargass/dsa/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
