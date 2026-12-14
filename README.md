@@ -7,6 +7,7 @@ My Data Structures and Algorithms practice in Python, including problem solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/nisargass/dsa/tree/main/0075-sort-colors/) | Medium |
+| [0189-rotate-array](https://github.com/nisargass/dsa/tree/main/0189-rotate-array/) | Medium |
 | [0344-reverse-string](https://github.com/nisargass/dsa/tree/main/0344-reverse-string/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -17,6 +18,7 @@ My Data Structures and Algorithms practice in Python, including problem solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/nisargass/dsa/tree/main/0075-sort-colors/) | Medium |
+| [0189-rotate-array](https://github.com/nisargass/dsa/tree/main/0189-rotate-array/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/nisargass/dsa/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/nisargass/dsa/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 ## Sorting
@@ -72,4 +74,8 @@ My Data Structures and Algorithms practice in Python, including problem solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0460-lfu-cache](https://github.com/nisargass/dsa/tree/main/0460-lfu-cache/) | Hard |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0189-rotate-array](https://github.com/nisargass/dsa/tree/main/0189-rotate-array/) | Medium |
 <!---LeetCode Topics End-->
