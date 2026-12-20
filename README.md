@@ -6,6 +6,7 @@ My Data Structures and Algorithms practice in Python, including problem solution
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/nisargass/dsa/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/nisargass/dsa/tree/main/0075-sort-colors/) | Medium |
 | [0189-rotate-array](https://github.com/nisargass/dsa/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/nisargass/dsa/tree/main/0283-move-zeroes/) | Easy |
@@ -18,6 +19,7 @@ My Data Structures and Algorithms practice in Python, including problem solution
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/nisargass/dsa/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/nisargass/dsa/tree/main/0075-sort-colors/) | Medium |
 | [0189-rotate-array](https://github.com/nisargass/dsa/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/nisargass/dsa/tree/main/0283-move-zeroes/) | Easy |
