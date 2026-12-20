@@ -22,6 +22,7 @@ My Data Structures and Algorithms practice in Python, including problem solution
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nisargass/dsa/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/nisargass/dsa/tree/main/0075-sort-colors/) | Medium |
 | [0189-rotate-array](https://github.com/nisargass/dsa/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/nisargass/dsa/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/nisargass/dsa/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/nisargass/dsa/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/nisargass/dsa/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -29,6 +30,7 @@ My Data Structures and Algorithms practice in Python, including problem solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/nisargass/dsa/tree/main/0075-sort-colors/) | Medium |
+| [0268-missing-number](https://github.com/nisargass/dsa/tree/main/0268-missing-number/) | Easy |
 | [0761-special-binary-string](https://github.com/nisargass/dsa/tree/main/0761-special-binary-string/) | Hard |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -65,6 +67,7 @@ My Data Structures and Algorithms practice in Python, including problem solution
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/nisargass/dsa/tree/main/0268-missing-number/) | Easy |
 | [0460-lfu-cache](https://github.com/nisargass/dsa/tree/main/0460-lfu-cache/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
@@ -82,4 +85,13 @@ My Data Structures and Algorithms practice in Python, including problem solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/nisargass/dsa/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/nisargass/dsa/tree/main/0268-missing-number/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/nisargass/dsa/tree/main/0268-missing-number/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/nisargass/dsa/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
